@@ -6,7 +6,7 @@ Hands-on lab and talk materials for Hashrope: a persistent data structure for mu
 
 - **Hands-on lab (Colab):** [Open in Colab](https://colab.research.google.com/github/jemsbhai/hashrope-lab/blob/main/hashrope-hands-on-lab.ipynb) — diagrams, worked use cases, exercises with answer keys, and a capstone. Notebook file: `hashrope-hands-on-lab.ipynb`
 - **Live demo:** https://hashrope.lovable.app — playground, live tree, repetition at 2^60, and in-browser benchmarks, all running the published npm package.
-- **Slide deck:** `hashrope-talk.pptx` — the ICTAI 2026 talk deck ("Hashrope: A Persistent Data Structure for Mechanisms of LLM Context Management"), including the demo slide with QR code and install lines.
+- **Slide deck (Space Coast Devs, December 16, 2026):** [View on Google Drive](https://docs.google.com/presentation/d/1CxWg1zghImsDnpphB4szBvymeBavyrf0/edit?usp=drivesdk&ouid=105778432461045075235&rtpof=true&sd=true) — "Hashrope: One Data Structure, Four Languages", including the demo slide with QR code and install lines. File: `hashrope-talk.pptx`
 
 ## Install
 
